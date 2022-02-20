@@ -2,7 +2,14 @@
 [Work in Progress]
 
 
-https://docs.godotengine.org/en/stable/tutorials/scripting/gdnative/gdnative_cpp_example.html
+## Prerequisites
+
+* a Godot 3.x executable
+* a C++ compiler
+* SCons as a build tool
+
+
+We will be following [gdnative_cpp_example Godot guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdnative/gdnative_cpp_example.html).
 
 ## Go to your Godot project, run
 
