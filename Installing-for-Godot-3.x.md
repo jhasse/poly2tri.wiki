@@ -26,7 +26,7 @@ Create an `api.json`:
 
     cd godot-cpp
     <path to godot> --gdnative-generate-json-api api.json
-    mv godot-cpp/api.json ../
+    mv ./api.json ../
 
 Compile the module with scons (in `cpp_root`):
 
