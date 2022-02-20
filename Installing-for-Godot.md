@@ -314,6 +314,7 @@ OSX.64=[]
 Create `<project root>/bin/gdexample.gdns`:
 
 <details>
+
 ```
 [gd_resource type="NativeScript" load_steps=2 format=2]
 
@@ -325,6 +326,7 @@ resource_name = "gdexample"
 class_name = "GDExample"
 library = ExtResource( 1 )
 ```
+
 </details>
 
 ## In your project
