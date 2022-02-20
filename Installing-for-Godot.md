@@ -35,6 +35,8 @@ Compile the module with scons (in `cpp_root`):
 
 Create `cpp_root/godot-cpp/gdexample.h`:
 
+<details>
+
 ```cpp
 #ifndef GDEXAMPLE_H
 #define GDEXAMPLE_H
@@ -66,7 +68,12 @@ public:
 #endif
 ```
 
+</details>
+
 Create `cpp_root/godot-cpp/gdexample.cpp`:
+
+<details>
+
 ```cpp
 #include "gdexample.h"
 
@@ -108,7 +115,12 @@ void GDExample::_process(float delta) {
 
 ```
 
+</details>
+
 Create `cpp_root/godot-cpp/gdlibrary.cpp`:
+
+<details>
+
 ```cpp
 #include "gdexample.h"
 
@@ -127,6 +139,8 @@ extern "C" void GDN_EXPORT godot_nativescript_init(void *handle) {
 }
 ```
 
+</details>
+
 ## Clone poly2tri
 
 At `cpp_root`:
@@ -144,6 +158,8 @@ Then, in `cpp_root`, run:
 ## Build stuff
 
 In the `cpp_root` create `SConstruct` file:
+
+<details>
 
 ```
 #!python
@@ -257,6 +273,8 @@ Default(library)
 Help(opts.GenerateHelpText(env))
 ```
 
+</details>
+
 Go to the `SConstruct` file and change `demo/bin/` to `<project root>/bin`.
 
 In `cpp_root` run:
@@ -267,6 +285,8 @@ In `cpp_root` run:
 ## Creating a sprite
 
 Create `<project root>/bin/gdexample.gdnlib`:
+
+<details>
 
 ```
 [general]
@@ -289,8 +309,11 @@ Windows.64=[]
 OSX.64=[]
 ```
 
+</details>
+
 Create `<project root>/bin/gdexample.gdns`:
 
+<details>
 ```
 [gd_resource type="NativeScript" load_steps=2 format=2]
 
@@ -302,6 +325,7 @@ resource_name = "gdexample"
 class_name = "GDExample"
 library = ExtResource( 1 )
 ```
+</details>
 
 ## In your project
 
