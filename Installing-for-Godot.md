@@ -33,7 +33,7 @@ Compile the module with scons:
 
 ## Create a few files:
 
-Create <project path>/godot-cpp/gdexample.h:
+Create `<project path>/godot-cpp/gdexample.h`:
 
 ```cpp
 #ifndef GDEXAMPLE_H
@@ -66,7 +66,7 @@ public:
 #endif
 ```
 
-Create <project path>/godot-cpp/gdexample.cpp:
+Create `<project path>/godot-cpp/gdexample.cpp`:
 ```cpp
 #include "gdexample.h"
 
@@ -97,7 +97,7 @@ void GDExample::_process(float delta) {
 }
 ```
 
-Create <project path>/godot-cpp/gdlibrary.cpp:
+Create `<project path>/godot-cpp/gdlibrary.cpp`:
 ```cpp
 #include "gdexample.h"
 
@@ -116,3 +116,7 @@ extern "C" void GDN_EXPORT godot_nativescript_init(void *handle) {
 }
 ```
 
+## Build stuff
+
+In `godot-cpp` run:
+    scons platform=linux
