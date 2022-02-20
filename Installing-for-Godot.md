@@ -11,21 +11,21 @@ We will be following [gdnative_cpp_example Godot guide](https://docs.godotengine
 
 ## Start
 
-Move your project into an empty folder "cpp_root".
+Move your `<project folder>` into an empty folder "cpp_root".
 
-(If your project was a git repo, you can move the repo a folder up)
+If your project was a git repo, you can move the repo a folder up, see [here](https://stackoverflow.com/a/5408577/3124150) how.
 
-    git init
+If it wasn't a git repo, simply run `git init` in `cpp_root`.
 
 Clone the cpp submodule:
 
     git clone --recursive -b 3.x https://github.com/godotengine/godot-cpp
 
-Create an api.json
+Create an `api.json`:
 
+    cd godot-cpp
     <path to godot> --gdnative-generate-json-api api.json
-
-And move it to `cpp_root`.
+    mv godot-cpp/api.json ../
 
 Compile the module with scons (in `cpp_root`):
 
@@ -275,16 +275,16 @@ Help(opts.GenerateHelpText(env))
 
 </details>
 
-Go to the `SConstruct` file and change `demo/bin/` to `<project root>/bin`.
+Go to the `SConstruct` file and change `demo/bin/` to `<project folder>/bin`.
 
 In `cpp_root` run:
     
-    mkdir <project root>/bin
+    mkdir <project folder>/bin
     scons platform=linux
 
 ## Creating a sprite
 
-Create `<project root>/bin/gdexample.gdnlib`:
+Create `<project folder>/bin/gdexample.gdnlib`:
 
 <details>
 
@@ -311,7 +311,7 @@ OSX.64=[]
 
 </details>
 
-Create `<project root>/bin/gdexample.gdns`:
+Create `<project folder>/bin/gdexample.gdns`:
 
 <details>
 
