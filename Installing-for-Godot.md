@@ -22,3 +22,7 @@ Clone the cpp submodule, change the 3.x to your Godot version:
     git submodule add -b 3.x https://github.com/godotengine/godot-cpp
     cd godot-cpp
     git submodule update --init
+
+Compile the module with scons.
+
+    scons platform=linux generate_bindings=yes bits=64 -j$(nproc)
