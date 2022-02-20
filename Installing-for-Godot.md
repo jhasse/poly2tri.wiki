@@ -120,7 +120,7 @@ extern "C" void GDN_EXPORT godot_nativescript_init(void *handle) {
 
 ## Clone poly2tri
 
-At `<project root>`:
+At `cpp_root`:
 
     git clone https://github.com/jhasse/poly2tri.git
     mkdir poly2tri/build && cd poly2tri/build
