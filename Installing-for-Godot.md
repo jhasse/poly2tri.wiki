@@ -27,12 +27,11 @@ Create an api.json
 
     <path to godot> --gdnative-generate-json-api api.json
 
-And move it to your godot project's root.
+And move it to `cpp_root`.
 
-Compile the module with scons:
+Compile the module with scons (in `cpp_root`):
 
-    cd godot-cpp
-    scons platform=linux generate_bindings=yes bits=64 use_custom_api_file=yes custom_api_file=../api.json -j$(nproc)
+    scons platform=linux generate_bindings=yes bits=64 use_custom_api_file=yes custom_api_file=api.json -j$(nproc)
 
 ## Create a few files:
 
