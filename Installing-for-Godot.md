@@ -23,6 +23,12 @@ Clone the cpp submodule, change the 3.x to your Godot version:
     cd godot-cpp
     git submodule update --init
 
-Compile the module with scons.
+Create an api.json
 
-    scons platform=linux generate_bindings=yes bits=64 -j$(nproc)
+    godot --gdnative-generate-json-api api.json
+
+And move it to your godot project's root.
+
+Compile the module with scons:
+
+    scons platform=linux generate_bindings=yes bits=64 use_custom_api_file=yes custom_api_file=<path to project root>/api.json -j$(nproc)
