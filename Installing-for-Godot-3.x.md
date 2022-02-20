@@ -28,10 +28,6 @@ Create an `api.json`:
     <path to godot> --gdnative-generate-json-api api.json
     mv ./api.json ../
 
-Compile the module with scons (in `cpp_root`):
-
-    scons platform=linux generate_bindings=yes bits=64 use_custom_api_file=yes custom_api_file=api.json -j$(nproc)
-
 ## Create a few files:
 
 Create `cpp_root/godot-cpp/gdexample.h`:
@@ -279,7 +275,8 @@ Help(opts.GenerateHelpText(env))
 Go to the `SConstruct` file and change `demo/bin/` to `<project folder>/bin`.
 
 In `cpp_root` run:
-    
+
+    scons platform=linux generate_bindings=yes bits=64 use_custom_api_file=yes custom_api_file=api.json -j$(nproc)
     mkdir <project folder>/bin
     scons platform=linux
 
