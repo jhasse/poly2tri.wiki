@@ -276,8 +276,10 @@ Go to the `SConstruct` file and change `demo/bin/` to `<project folder>/bin`.
 
 In `cpp_root` run:
 
-    scons platform=linux generate_bindings=yes bits=64 use_custom_api_file=yes custom_api_file=api.json -j$(nproc)
     mkdir <project folder>/bin
+    cd godot-cpp
+    scons platform=linux generate_bindings=yes bits=64 use_custom_api_file=yes custom_api_file=api.json -j$(nproc)
+    cd ..
     scons platform=linux
 
 ## Creating a sprite
