@@ -2,4 +2,4 @@
 [Work in Progress]
 
 
-https://docs.godotengine.org/en/3.2/tutorials/plugins/gdnative/gdnative-cpp-example.html
+https://docs.godotengine.org/en/stable/tutorials/scripting/gdnative/gdnative_cpp_example.html
