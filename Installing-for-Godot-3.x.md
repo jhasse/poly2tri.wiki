@@ -142,7 +142,7 @@ extern "C" void GDN_EXPORT godot_nativescript_init(void *handle) {
 
 At `cpp_root`:
 
-    git clone https://github.com/jhasse/poly2tri.git
+    git submodule add  https://github.com/jhasse/poly2tri.git
 
 Go to `root_cpp/poly2tri/CMakeFiles.txt` and add `set(CMAKE_POSITION_INDEPENDENT_CODE ON)` after `set(CMAKE_CXX_STANDARD 14)`.
 
