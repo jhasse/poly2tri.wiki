@@ -13,6 +13,8 @@ We will be following [gdnative_cpp_example Godot guide](https://docs.godotengine
 
     git clone --recursive https://github.com/EmmanuelMess/Godot-poly2tri.git
 
+And import Godot-poly2tri/demo/project.godot in Godot
+
 ## All steps
 
 ### Start
