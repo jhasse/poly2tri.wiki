@@ -278,7 +278,7 @@ In `cpp_root` run:
 
     mkdir <project folder>/bin
     cd godot-cpp
-    scons platform=linux generate_bindings=yes bits=64 use_custom_api_file=yes custom_api_file=api.json -j$(nproc)
+    scons platform=linux generate_bindings=yes bits=64 use_custom_api_file=yes custom_api_file=../api.json -j$(nproc)
     cd ..
     scons platform=linux
 
