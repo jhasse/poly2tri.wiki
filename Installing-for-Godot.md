@@ -19,9 +19,7 @@ We will be following [gdnative_cpp_example Godot guide](https://docs.godotengine
 
 Clone the cpp submodule, change the 3.x to your Godot version:
 
-    git submodule add -b 3.x https://github.com/godotengine/godot-cpp
-    cd godot-cpp
-    git submodule update --init
+    git clone --recursive -b 3.x https://github.com/godotengine/godot-cpp
 
 Create an api.json
 
