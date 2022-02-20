@@ -7,7 +7,7 @@
 * SCons as a build tool (`python3 -m pip install scons`)
 
 
-We will be following [gdnative_cpp_example Godot guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdnative/gdnative_cpp_example.html).
+We will be following [gdnative_cpp_example Godot guide](https://docs.godotengine.org/en/3.3/tutorials/scripting/gdnative/gdnative_cpp_example.html) with several modifications.
 
 ## Start
 
