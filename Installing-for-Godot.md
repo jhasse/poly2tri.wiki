@@ -280,3 +280,13 @@ class_name = "GDExample"
 library = ExtResource( 1 )
 ```
 
+## Clone poly2tri
+
+At `<project root>`:
+
+    git clone https://github.com/jhasse/poly2tri.git
+    mkdir poly2tri/build && cd poly2tri/build
+    cmake -GNinja ..
+    cmake --build .
+
+
