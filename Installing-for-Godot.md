@@ -4,9 +4,9 @@
 
 ## Prerequisites
 
-* a Godot 3.x executable
-* a C++ compiler
-* SCons as a build tool
+* a Godot 3.x executable ([https://godotengine.org/download/linux](https://godotengine.org/download/linux))
+* a C++ compiler (`sudo apt install cmake`)
+* SCons as a build tool (`python3 -m pip install scons`)
 
 
 We will be following [gdnative_cpp_example Godot guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdnative/gdnative_cpp_example.html).
