@@ -1,6 +1,4 @@
 # Installing for Godot 3.x
-[Work in Progress]
-
 
 ## Prerequisites
 
@@ -72,6 +70,9 @@ Create `cpp_root/godot-cpp/gdexample.cpp`:
 ```cpp
 #include "gdexample.h"
 
+#include <vector>
+#include <poly2tri.h>
+
 using namespace godot;
 
 void GDExample::_register_methods() {
@@ -96,7 +97,15 @@ void GDExample::_process(float delta) {
     Vector2 new_position = Vector2(10.0 + (10.0 * sin(time_passed * 2.0)), 10.0 + (10.0 * cos(time_passed * 1.5)));
 
     set_position(new_position);
+
+    std::vector<p2t::Point*> polyline{ new p2t::Point(0, 0), new p2t::Point(0, 1),
+                                     new p2t::Point(1, 1), new p2t::Point(1, 0) };
+    p2t::CDT cdt{ polyline };
+    const auto result = cdt.GetTriangles();
+    p2t::IsDelaunay(result);
+
 }
+
 ```
 
 Create `cpp_root/godot-cpp/gdlibrary.cpp`:
