@@ -289,4 +289,12 @@ class_name = "GDExample"
 library = ExtResource( 1 )
 ```
 
+## In your project
+
+1. Open Godot and load your project
+2. Create a new Spacial called "Main", and save the scene as "main.tscn"
+3. Create a new Sprite, set Centered to false and set texture to Godot's icon
+4. Load bin/gdexample.gdns as its script
+5. Run Main scene
+6. If the sprite moves, it worked. If it doesn't check all steps.
 
