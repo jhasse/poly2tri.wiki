@@ -242,3 +242,42 @@ In `cpp_root` run:
     mkdir <project root>/bin
     scons platform=linux
 
+## Creating a sprite
+
+Create `<project root>/bin/gdexample.gdnlib`:
+
+```
+[general]
+
+singleton=false
+load_once=true
+symbol_prefix="godot_"
+reloadable=false
+
+[entry]
+
+X11.64="res://bin/x11/libgdexample.so"
+Windows.64="res://bin/win64/libgdexample.dll"
+OSX.64="res://bin/osx/libgdexample.dylib"
+
+[dependencies]
+
+X11.64=[]
+Windows.64=[]
+OSX.64=[]
+```
+
+Create `<project root>/bin/gdexample.gdns`:
+
+```
+[gd_resource type="NativeScript" load_steps=2 format=2]
+
+[ext_resource path="res://bin/gdexample.gdnlib" type="GDNativeLibrary" id=1]
+
+[resource]
+
+resource_name = "gdexample"
+class_name = "GDExample"
+library = ExtResource( 1 )
+```
+
