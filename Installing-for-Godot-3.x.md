@@ -19,7 +19,8 @@ If it wasn't a git repo, simply run `git init` in `cpp_root`.
 
 Clone the cpp submodule:
 
-    git clone --recursive -b 3.x https://github.com/godotengine/godot-cpp
+    git submodule add -b 3.x https://github.com/godotengine/godot-cpp
+    git submodule update --init --recursive
 
 Create an `api.json`:
 
