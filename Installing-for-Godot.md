@@ -25,7 +25,7 @@ Clone the cpp submodule, change the 3.x to your Godot version:
 
 Create an api.json
 
-    godot --gdnative-generate-json-api api.json
+    <path to godot> --gdnative-generate-json-api api.json
 
 And move it to your godot project's root.
 
