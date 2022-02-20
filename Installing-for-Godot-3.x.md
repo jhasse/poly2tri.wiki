@@ -9,7 +9,13 @@
 
 We will be following [gdnative_cpp_example Godot guide](https://docs.godotengine.org/en/3.3/tutorials/plugins/gdnative/gdnative-cpp-example.html) with several modifications.
 
-## Start
+## Direct install:
+
+    git clone --recursive https://github.com/EmmanuelMess/Godot-poly2tri.git
+
+## All steps
+
+### Start
 
 Move your `<project folder>` into an empty folder "cpp_root".
 
@@ -138,7 +144,7 @@ extern "C" void GDN_EXPORT godot_nativescript_init(void *handle) {
 
 </details>
 
-## Clone poly2tri
+### Clone poly2tri
 
 At `cpp_root`:
 
@@ -152,7 +158,7 @@ Then, in `cpp_root`, run:
     cmake -GNinja ..
     cmake --build .
 
-## Build stuff
+### Build stuff
 
 In the `cpp_root` create `SConstruct` file:
 
@@ -282,7 +288,7 @@ In `cpp_root` run:
     cd ..
     scons platform=linux
 
-## Creating a sprite
+### Creating a sprite
 
 Create `<project folder>/bin/gdexample.gdnlib`:
 
@@ -329,7 +335,7 @@ library = ExtResource( 1 )
 
 </details>
 
-## In your project
+### In your project
 
 1. Open Godot and load your project
 2. Create a new Spacial called "Main", and save the scene as "main.tscn"
